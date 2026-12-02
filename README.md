@@ -147,3 +147,17 @@ This grants `pay` the right to prompt for your password or fingerprint before ac
 MIT — see [LICENSE](./LICENSE).
 
 Subject to the foregoing, the Terms of Service available at [solana.com/tos](https://solana.com/tos)
+
+## Related
+
+<!-- related:begin -->
+Forked into the AlgoVoi estate and filed under the **payments** category — [browse the payments category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Apayments).
+
+- [`algovoi-pef`](https://github.com/chopmob-cloud/algovoi-pef): Payment Evidence Frame (PEF) v1 -- AlgoVoi canonical wrapper for payment-lifecycle receipts
+- [`algovoi-platform`](https://github.com/chopmob-cloud/algovoi-platform): AlgoVoi Platform: payment rails, verifiable compliance estate and the post-quantum substrate they share
+- [`AlgoVoi-Platform-Adapters`](https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters): AlgoVoi apps & adapters — ecommerce, marketplace, AI-agent
+- [`algovoi-recurr`](https://github.com/chopmob-cloud/algovoi-recurr): Open format and method for AlgoVoi Recurr Tier 2 standing authorities
+- [`ap2-pq-conformance`](https://github.com/chopmob-cloud/ap2-pq-conformance): Joint canonical home for AP2 Post-Quantum cross-scheme conformance fixtures (AlgoVoi + PQSafe)
+- [`elizaos-plugin-algovoi`](https://github.com/chopmob-cloud/elizaos-plugin-algovoi): Multi-chain agent-to-agent (A2A) crypto payments for ElizaOS
+- [`substrate-comparisons`](https://github.com/chopmob-cloud/substrate-comparisons): A reproducible comparison of substrate methods for agentic-payment records
+<!-- related:end -->
